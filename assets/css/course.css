@@ -1,0 +1,166 @@
+/* Стиль курса «Феминизм: идеи и история». Все значения берутся из tokens.css (переменные --ink, --purple и т. д.). */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body.course,.course{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-text);font-size:19px;line-height:30px;-webkit-font-smoothing:antialiased}
+.course :focus-visible{outline:3px solid var(--purple-bright);outline-offset:3px;border-radius:4px}
+.course a{color:var(--purple);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+.course a:hover{color:var(--ink)}
+
+/* страница */
+.page{max-width:var(--page);margin:0 auto;padding:0 var(--space-6) var(--space-16)}
+.stack>*+*{margin-top:var(--space-6)}
+.stack--sections>*+*{margin-top:var(--space-12)}
+.prose{max-width:var(--measure)}
+.course h2+*,.course h3+*{margin-top:var(--space-4)}
+.prose p{margin:0}
+.prose p+p{margin-top:var(--space-4)}
+.prose strong{font-weight:700}
+.course h1,.course h2,.course h3{font-family:var(--font-display);margin:0;color:var(--ink)}
+.h1{font-size:clamp(30px,3.6vw,40px);line-height:1.12;font-weight:900;letter-spacing:-.02em}
+.h2{font-size:clamp(24px,2.6vw,28px);line-height:1.2;font-weight:800;letter-spacing:-.015em}
+.h3{font-size:20px;line-height:1.3;font-weight:800;letter-spacing:-.01em}
+.small{font-size:16px;line-height:24px}
+.muted{color:var(--ink-muted)}
+
+/* метки-таблетки */
+.tag{display:inline-flex;align-items:center;gap:var(--space-2);font-size:13px;line-height:16px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;padding:8px 14px;border-radius:var(--radius-pill);background:var(--ink);color:var(--white)}
+.tag--green{background:var(--green);color:var(--ink)}
+.tag--white{background:var(--white);color:var(--ink)}
+.tag--lilac{background:var(--lilac);color:var(--purple)}
+
+/* шапка урока: фиолетовый плакат */
+.hero{position:relative;overflow:hidden;background:var(--purple);color:var(--white);border-radius:0 0 var(--radius-lg) var(--radius-lg);padding:var(--space-16) var(--space-8) var(--space-12);margin:0 calc(var(--space-6)*-1)}
+.hero .h1{color:var(--white);font-size:clamp(32px,5vw,50px);line-height:1.08;letter-spacing:-.025em;max-width:15em;position:relative;z-index:1}
+.hero__meta{display:flex;flex-wrap:wrap;gap:var(--space-2);margin-bottom:var(--space-6);position:relative;z-index:1}
+.hero__lead{max-width:34em;margin-top:var(--space-6);font-size:21px;line-height:30px;color:var(--white);position:relative;z-index:1}
+.hero__shape{position:absolute;pointer-events:none}
+.hero__shape--disc{right:-80px;top:-80px;width:320px;height:320px;border-radius:50%;background:var(--purple-bright)}
+.hero__shape--half{right:120px;bottom:-60px;width:200px;height:100px;border-radius:100px 100px 0 0;background:var(--green)}
+.hero__shape--bar{right:0;bottom:48px;width:96px;height:24px;border-radius:12px 0 0 12px;background:var(--white)}
+
+/* блоки урока: каждый узнаётся по цвету и значку, подписей-названий нет */
+.block{position:relative;border-radius:var(--radius-lg);padding:var(--space-8);padding-left:calc(var(--space-8) + 64px)}
+.block>.icon{position:absolute;left:var(--space-8);top:var(--space-8);width:40px;height:40px}
+.block p{margin:0}
+.block p+p{margin-top:var(--space-4)}
+.block--scene{background:var(--mint);color:var(--ink)}
+.block--term{background:var(--purple);color:var(--white)}
+.block--term a{color:var(--white)}
+.block--think{background:var(--white);color:var(--ink);box-shadow:inset 0 0 0 3px var(--ink)}
+.block--care{background:var(--ink);color:var(--white)}
+.block--care a{color:var(--white)}
+.block--quiet{background:var(--lilac);color:var(--ink)}
+
+
+.block--scene .icon{color:var(--green-deep)}
+.block--term .icon{color:var(--green)}
+.block--think .icon{color:var(--purple)}
+.block--care .icon{color:var(--green)}
+.block--quiet .icon{color:var(--purple)}
+
+/* карточка термина */
+.term__word{font-family:var(--font-display);font-weight:900;font-size:clamp(26px,3vw,30px);line-height:1.15;letter-spacing:-.015em;color:var(--white)}
+.term__en{display:inline-block;margin-left:var(--space-3);font-size:16px;font-weight:500;color:var(--lilac);letter-spacing:.2px}
+.term__def{margin-top:var(--space-3)!important;font-size:20px;line-height:30px}
+
+/* вопросы с ответами */
+.checks{counter-reset:q;list-style:none;margin:0;padding:0;display:grid;gap:var(--space-4)}
+.checks li{counter-increment:q;position:relative;background:var(--white);border-radius:var(--radius-md);padding:var(--space-6) var(--space-6) var(--space-6) calc(var(--space-6) + 56px);box-shadow:inset 0 0 0 2px var(--lilac)}
+.checks li::before{content:counter(q);position:absolute;left:var(--space-6);top:var(--space-6);width:40px;height:40px;border-radius:50%;background:var(--green);color:var(--ink);font-family:var(--font-display);font-weight:900;font-size:20px;line-height:40px;text-align:center}
+.checks p{margin:0}
+.checks details{margin-top:var(--space-3)}
+.checks summary{cursor:pointer;display:inline-flex;align-items:center;gap:var(--space-2);font-weight:700;color:var(--purple);font-size:16px;list-style:none;padding:8px 14px;border-radius:var(--radius-pill);background:var(--lilac)}
+.checks summary::-webkit-details-marker{display:none}
+.checks summary::before{content:"";width:10px;height:10px;border-right:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(45deg) translate(-2px,-2px)}
+.checks details[open] summary::before{transform:rotate(-135deg) translate(-2px,-2px)}
+.checks .answer{margin-top:var(--space-3);padding:var(--space-4);background:var(--mint);border-radius:var(--radius-sm);font-size:17px;line-height:26px}
+.verdict{display:inline-flex;align-items:center;gap:var(--space-2);font-weight:700;font-size:16px}
+.verdict--ok{color:var(--green-deep)}
+.verdict--no{color:var(--berry)}
+.verdict svg{width:20px;height:20px}
+
+/* таблицы: источники и глоссарий */
+.table{width:100%;border-collapse:collapse;font-size:16px;line-height:24px;background:var(--white);border-radius:var(--radius-md);overflow:hidden}
+.table th{background:var(--ink);color:var(--white);text-align:left;font-size:13px;line-height:16px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;padding:14px var(--space-4)}
+.table td{padding:var(--space-3) var(--space-4);border-top:1px solid var(--lilac);vertical-align:top}
+.table tr:nth-child(even) td{background:var(--paper)}
+.table .en{color:var(--ink-muted)}
+
+/* возвращение: три точки повторения */
+.return{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-4)}
+.return__item{background:var(--lilac);border-radius:var(--radius-md);padding:var(--space-4) var(--space-6)}
+.return__day{font-family:var(--font-display);font-weight:900;font-size:40px;line-height:40px;color:var(--purple)}
+.return__item p{margin:var(--space-2) 0 0;font-size:16px;line-height:24px}
+
+/* прогресс модуля */
+.steps{display:flex;gap:var(--space-2);align-items:center}
+.steps i{flex:1;height:10px;border-radius:5px;background:var(--lilac)}
+.steps i.done{background:var(--green)}
+.steps i.now{background:var(--purple)}
+
+/* кнопки */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 var(--space-6);border-radius:var(--radius-pill);border:0;background:var(--purple);color:var(--white);font:700 17px/1 var(--font-text);text-decoration:none;cursor:pointer}
+.course a.btn,.btn{color:var(--white);text-decoration:none}
+.btn:hover,.course a.btn:hover{background:var(--ink);color:var(--white)}
+.btn--green,.course a.btn--green{background:var(--green);color:var(--ink)}
+.btn--green:hover,.course a.btn--green:hover{background:var(--ink);color:var(--white)}
+.btn--ghost,.course a.btn--ghost{background:transparent;color:var(--purple);box-shadow:inset 0 0 0 3px var(--purple)}
+
+/* мультик: плоская картинка 16:9 */
+.toon{margin-inline:0;margin-bottom:0}
+.toon__frame{position:relative;aspect-ratio:16/9;border-radius:var(--radius-lg);overflow:hidden;background:var(--lilac)}
+.toon__frame>svg,.toon__frame>img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.toon__badge{position:absolute;left:var(--space-4);top:var(--space-4);z-index:2}
+.toon figcaption{margin-top:var(--space-3);font-size:16px;line-height:24px;color:var(--ink-muted)}
+
+@media (max-width:720px){
+  .course{font-size:18px;line-height:29px}
+  .hero{padding:var(--space-12) var(--space-6) var(--space-8)}
+  .hero .h1{font-size:clamp(30px,8vw,38px)}
+  .block{padding:var(--space-6);padding-top:calc(var(--space-6) + 52px)}
+  .block>.icon{left:var(--space-6);top:var(--space-6)}
+  .checks li{padding:calc(var(--space-6) + 52px) var(--space-6) var(--space-6)}
+  .return{grid-template-columns:1fr}
+  .table{display:block;overflow-x:auto}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.hero{border-radius:0}.block--think{box-shadow:none;border:3px solid #000}}
+.course h2+*,.course h3+*{margin-top:var(--space-4)}
+
+/* современная типографика */
+.course{font-kerning:normal;font-optical-sizing:auto;font-feature-settings:"kern","liga";text-rendering:optimizeLegibility}
+.course h1,.course h2,.course h3,.hero__lead,.term__word{text-wrap:balance}
+.course p,.course li,.checks .answer{text-wrap:pretty;hanging-punctuation:first}
+.table td,.return__day,.checks li::before,.tag{font-variant-numeric:tabular-nums lining-nums}
+.course{color-scheme:light}
+@media (prefers-reduced-motion:reduce){.course *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Героини на обложке урока и два кадра мультика */
+.hero--art{padding-right:var(--space-8)}
+.hero__art{position:absolute;right:var(--space-8);bottom:0;width:min(34%,340px);height:auto;display:block;z-index:1}
+@media (min-width:721px){.hero--art .h1,.hero--art .hero__lead{max-width:min(60%,30em)}}
+@media (max-width:720px){.hero__art{position:relative;right:auto;display:block;width:min(78%,300px);margin:var(--space-6) auto calc(var(--space-8)*-1)}}
+.toons{margin:var(--space-6) 0 0}
+.toons__pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)}
+.toons__pair .toon__frame{aspect-ratio:16/9}
+.toons__cap{margin:var(--space-3) 0 0;font-size:16px;line-height:24px;color:var(--ink-muted)}
+@media (max-width:720px){.toons__pair{grid-template-columns:1fr}}
+
+.reveals{display:grid;gap:var(--space-3,12px)}
+.reveal{border:2px solid currentColor;border-radius:12px;padding:12px 16px;background:transparent}
+.reveal summary{cursor:pointer;font-weight:700;list-style:none}
+.reveal summary::before{content:"+ ";}
+.reveal[open] summary::before{content:"− ";}
+.reveal p{margin:10px 0 0}
+
+/* --- конструктивистская геометрия (по духу Эля Лисицкого) --- */
+.hero{clip-path:polygon(0 0,100% 0,100% calc(100% - 30px),0 100%);border-radius:0;padding-bottom:calc(var(--space-12) + 24px)}
+.hero__geo{position:absolute;top:0;right:0;width:46%;height:100%;pointer-events:none;z-index:0}
+.hero__geo+.hero__meta,.hero__geo~*{position:relative;z-index:1}
+@media (max-width:720px){.hero__geo{width:62%;opacity:.7}.hero{clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),0 100%)}}
+@media print{.hero{clip-path:none}.hero__geo{display:none}}
+/* заголовки разделов: короткая косая планка */
+.course .h2{position:relative;padding-top:18px}
+.course .h2::before{content:"";position:absolute;left:0;top:0;width:56px;height:8px;background:var(--green);transform:skewX(-35deg);transform-origin:left bottom}
+
+.scene-wrap{margin:var(--space-6) 0}.scene__fig{margin:0;border-radius:var(--radius-lg) var(--radius-lg) 0 0;overflow:hidden;background:var(--lilac)}.scene__fig svg{display:block;width:100%;height:auto;aspect-ratio:16/9}.scene-wrap>.block--scene{border-top-left-radius:0;border-top-right-radius:0;margin:0}

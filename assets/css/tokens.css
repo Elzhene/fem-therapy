@@ -1,0 +1,7 @@
+/* Стиль курса «Феминизм: идеи и история» — generated from tokens.json */
+@font-face{font-family:"Montserrat";src:url("../fonts/Montserrat.woff") format("woff");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-Regular.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-Italic.woff") format("woff");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-Medium.woff") format("woff");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter";src:url("../fonts/Inter-Bold.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}
+:root{--paper:#FAF8FF;--white:#FFFFFF;--ink:#1B2A4A;--ink-muted:#44516F;--purple:#5A2BA8;--purple-bright:#7A3FE0;--lilac:#EDE4FB;--green:#1FB574;--green-deep:#0E6B47;--mint:#D9F4E6;--berry:#B3261E;--skin-light:#F2CDB0;--skin-mid:#D9A47E;--skin-deep:#8A5A3C;--hair-dark:#25283A;--hair-brown:#6B4130;--hair-grey:#BDB5C9;--space-1:4px;--space-2:8px;--space-3:12px;--space-4:16px;--space-6:24px;--space-8:32px;--space-12:48px;--space-16:64px;--radius-sm:8px;--radius-md:16px;--radius-lg:28px;--radius-pill:999px;--measure:680px;--page:1040px;--font-text:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;--font-display:"Montserrat", "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif}
